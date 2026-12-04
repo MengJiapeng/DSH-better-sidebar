@@ -54,7 +54,7 @@
 - **💬 侧边对话**（官方没有，beta）：Codex 风格侧边线程——继承主会话完整上下文独立运行，可持续追问，一键提升为顶层会话
 - **🖥️ 底部工作台**（官方没有）：右列交给 DSH 原生右侧栏，插件另加自绘底部工作台（拖拽分栏 / 按会话持久化），可与原生栏同时展开
 - **📂 模型打开侧边栏（可选）**：`sidebar_open` 工具让模型主动在侧边栏打开文件 / 文件夹 / 网页
-- **🔌 服务化扩展**：`ctx.betterSidebar` 向所有插件开放（`registerTab` / `registerFileViewer`），内置 5 tab + 3 viewer 走同一套 API，已有 **28+ 生态插件**（见「🌐 插件生态」）
+- **🔌 服务化扩展**：`ctx.betterSidebar` 向所有插件开放（`registerTab` / `registerFileViewer`），内置 5 tab + 3 viewer 走同一套 API，已有 **47+ 生态插件**（见「🌐 插件生态」）
 - **⚡ 按需加载**：启动只拉 ~325KB 核心，编辑器 / Mermaid / 第三语言词典按需加载 · **🌏 多语言**跟随 DSH · **🔁 会话隔离**按会话持久化布局
 
 ## 🚀 安装
@@ -321,7 +321,7 @@ export function apply(ctx: Context) {
 }
 ```
 
-GitHub topic [`dsh-better-sidebar`](https://github.com/topics/dsh-better-sidebar) 下已有 **28+ 生态插件**（持续增长中）：
+GitHub topic [`dsh-better-sidebar`](https://github.com/topics/dsh-better-sidebar) 下已有 **47+ 生态插件**（持续增长中）：
 
 <div align="center">
   <a href="https://github.com/user-attachments/assets/d4385b7e-aab4-425d-a5c4-2da5da81a34e"><img width="66%" alt="设置页「添加插件」弹窗：推荐插件目录 + 一键复制安装命令" src="https://github.com/user-attachments/assets/d4385b7e-aab4-425d-a5c4-2da5da81a34e" /></a><br />
@@ -331,8 +331,7 @@ GitHub topic [`dsh-better-sidebar`](https://github.com/topics/dsh-better-sidebar
 ### 📑 Tab 插件（注册侧边栏页面）
 
 <details>
-<summary><b>26 个插件（点击展开）</b></summary>
-<summary><b>25 个插件（点击展开）</b></summary>
+<summary><b>38 个插件（点击展开）</b></summary>
 
 | 插件 | ⭐ | 简介 |
 |---|---|---|
@@ -364,26 +363,38 @@ GitHub topic [`dsh-better-sidebar`](https://github.com/topics/dsh-better-sidebar
 | [baosfeng/my-dsh-plugins](https://github.com/baosfeng/my-dsh-plugins) | <img alt="stars" src="https://img.shields.io/github/stars/baosfeng/my-dsh-plugins?style=flat&color=4d6bfe" /> | 个人多插件合集（`dsh-file-activity`）：侧边栏文件活动页——记录文件读取 / 新增 / 修改历史与统计，按文件夹平铺，点击用原生预览打开 |
 | [Hoemr/dsh-better-overleaf](https://github.com/Hoemr/dsh-better-overleaf) | <img alt="stars" src="https://img.shields.io/github/stars/Hoemr/dsh-better-overleaf?style=flat&color=4d6bfe" /> | Overleaf 标签页：直连 CDP 浏览器登录（支持第三方 Chromium）、项目切换、工作区下 overleaf/ 目录本地 git 镜像与双向同步 |
 | [Andor-Z/dsh-turn-outline](https://github.com/Andor-Z/dsh-turn-outline) | <img alt="stars" src="https://img.shields.io/github/stars/Andor-Z/dsh-turn-outline?style=flat&color=4d6bfe" /> | 轮次轨迹页：按用户轮次折叠会话（输入 + 工具步骤 + 输出），点击任意步骤一键跳回对话原位；零 LLM、只读 |
+| [modusensus/dsh-mneme](https://github.com/modusensus/dsh-mneme) | <img alt="stars" src="https://img.shields.io/github/stars/modusensus/dsh-mneme?style=flat&color=4d6bfe" /> | 跨会话记忆引擎：autoDream 后台巩固、会话总结与用户画像，SQLite + 可人工编辑的 Markdown 镜像，完全离线私有；安装 better-sidebar 后注册「记忆库」Tab（记忆/实体/状态/设置四视图），未安装时保留侧边栏独立面板 |
+| [Awoodwhale/dsh-agent-persona](https://github.com/Awoodwhale/dsh-agent-persona) | <img alt="stars" src="https://img.shields.io/github/stars/Awoodwhale/dsh-agent-persona?style=flat&color=4d6bfe" /> | 按工作区或会话分发 system prompt 人设：一条人设可同时作用于多个工作区目录与会话，支持完全一致 / 前缀 / 包含 / 正则，越具体越优先，可标一条默认人设兜底；在设置页与对话页「人设」Tab 里管理，改完下一条消息生效 |
+| [kp-z/dsh-dev-git-graph](https://github.com/kp-z/dsh-dev-git-graph) | <img alt="stars" src="https://img.shields.io/github/stars/kp-z/dsh-dev-git-graph?style=flat&color=4d6bfe" /> | vscode-git-graph 忠实移植的提交图 Tab：唯一入口为 better-sidebar 原生 tab，自动绑定会话工作区，checkout/merge/rebase/push/tag/stash 全套 git 操作，明暗主题跟随，点文件 diff 直接打开内置 DiffTab；需先安装 dsh-better-sidebar |
+| [meyaomiao/dsh-github-workbench](https://github.com/meyaomiao/dsh-github-workbench) | <img alt="stars" src="https://img.shields.io/github/stars/meyaomiao/dsh-github-workbench?style=flat&color=4d6bfe" /> | better-sidebar「GitHub 工作台」Tab：远端仓库目录树 + Issues / Pull requests / Actions 页签，读之外支持新建 Issue/PR、评论、编辑、关闭重开、squash·merge·rebase 合并（强确认）与重跑/取消 CI；仓库弹层自动拉取有权限列表并支持公开仓搜索；未装 better-sidebar 时自动降级为独立右侧面板 |
+| [KannaKuron/dsh-ide-git](https://github.com/KannaKuron/dsh-ide-git) | <img alt="stars" src="https://img.shields.io/github/stars/KannaKuron/dsh-ide-git?style=flat&color=4d6bfe" /> | better-sidebar「Git」Tab：分支树（ahead/behind 角标、worktree 占用标记）、提交图谱与文本/分支/作者/日期/路径筛选、逐文件行级 diff、变更分组与提交框，外加合并、变基、优选、重置、贮藏与标签操作；破坏性动作二次确认，删除与丢弃工作区都可撤回。未装 better-sidebar 时自动注册到 DSH 原生右侧栏，可单独使用 |
+| [lpf20200901/dsh-memory-delta](https://github.com/lpf20200901/dsh-memory-delta) | <img alt="stars" src="https://img.shields.io/github/stars/lpf20200901/dsh-memory-delta?style=flat&color=4d6bfe" /> | 跨会话记忆：只注入变化的部分（无变化时零注入），带到期复核提醒、相关度排序检索和侧边栏页签 |
+| [meyaomiao/DSH-server-deck](https://github.com/meyaomiao/DSH-server-deck) | <img alt="stars" src="https://img.shields.io/github/stars/meyaomiao/DSH-server-deck?style=flat&color=4d6bfe" /> | 服务器卡片仪表盘：每台服务器一张卡片，展示在线状态、OS、运行时长、CPU/内存/磁盘用量与延迟；点卡片进入 xterm.js 交互终端，支持 ~/.ssh/config 一键导入（自动跳过 Git 托管别名）；安装 better-sidebar 后注册原生「服务器」Tab，未安装时保留独立抽屉 |
+| [xlennart/dsh-side-chat](https://github.com/xlennart/dsh-side-chat) | <img alt="stars" src="https://img.shields.io/github/stars/xlennart/dsh-side-chat?style=flat&color=4d6bfe" /> | 独立原生 DSH 侧边对话：自带分屏视图与可选的 Better Sidebar 页面；独立快捷键在两种模式下均可用 |
+| [YZDame/dsh-suhuang-scroll](https://github.com/YZDame/dsh-suhuang-scroll) | <img alt="stars" src="https://img.shields.io/github/stars/YZDame/dsh-suhuang-scroll?style=flat&color=4d6bfe" /> | 把本地苏黄共阅 Runtime 接入 DSH 设置与 better-sidebar，支持模型配置、连接测试和连续阅卷控制；使用前需安装 Suhuang Scroll Runtime 与 dsh-better-sidebar |
+| [Johnblur/dsh-bilingual-reader](https://github.com/Johnblur/dsh-bilingual-reader) | <img alt="stars" src="https://img.shields.io/github/stars/Johnblur/dsh-bilingual-reader?style=flat&color=4d6bfe" /> | 在 DSH 侧边栏读论文 PDF：原生 PDF 显示，选中一段文字即用大模型划词翻译，结合上下文、完全隔离主对话，只作阅读辅助 |
 
 </details>
 
 ### 🖼️ 预览插件（注册文件预览器）
 
 <details>
-<summary><b>3 个插件（点击展开）</b></summary>
+<summary><b>5 个插件（点击展开）</b></summary>
 
 | 插件 | ⭐ | 简介 |
 |---|---|---|
 | [HuanLinOTO/dsh-plugin-better-sidebar-plugin-office](https://github.com/HuanLinOTO/dsh-plugin-better-sidebar-plugin-office) | <img alt="stars" src="https://img.shields.io/github/stars/HuanLinOTO/dsh-plugin-better-sidebar-plugin-office?style=flat&color=4d6bfe" /> | Office 三件套预览（.docx / .xlsx / .pptx），独立 bundle 瘦身主体（官方推荐目录收录） |
 | [zemul/dsh-video-preview](https://github.com/zemul/dsh-video-preview) | <img alt="stars" src="https://img.shields.io/github/stars/zemul/dsh-video-preview?style=flat&color=4d6bfe" /> | 视频内联预览：.mp4 / .webm / .mov / .mkv / .avi，自带 /video 路由支持 HTTP Range 拖进度条 |
 | [dong-victor/dsh-better-sidebar-jupyter](https://github.com/dong-victor/dsh-better-sidebar-jupyter) | <img alt="stars" src="https://img.shields.io/github/stars/dong-victor/dsh-better-sidebar-jupyter?style=flat&color=4d6bfe" /> | `.ipynb` 可运行 Notebook 视图：懒启动 Python kernel、流式输出、保存回写 |
+| [AnakinCao/dsh-md-export](https://github.com/AnakinCao/dsh-md-export) | <img alt="stars" src="https://img.shields.io/github/stars/AnakinCao/dsh-md-export?style=flat&color=4d6bfe" /> | 在 better-sidebar 的 Markdown 工具栏上新增「导出」按钮：一键把当前 .md 渲染为独立 HTML（表格/代码块/Mermaid 图表内联，布局跟随预览主题）直接保存到同目录，或通过打印对话框导出为 PDF |
+| [AnakinCao/dsh-code-nav](https://github.com/AnakinCao/dsh-code-nav) | <img alt="stars" src="https://img.shields.io/github/stars/AnakinCao/dsh-code-nav?style=flat&color=4d6bfe" /> | 代码预览导航：按文件类型自动识别语言并高亮语法，符号大纲（类/方法/变量筛选 + 一键跳转），文件内查找（全部匹配高亮、上/下一处、区分大小写），接管 better-sidebar 的代码文件预览 |
 
 </details>
 
 ### 🧰 增强与工具
 
 <details>
-<summary><b>3 个插件（点击展开）</b></summary>
+<summary><b>4 个插件（点击展开）</b></summary>
 
 | 插件 | ⭐ | 简介 |
 |---|---|---|
